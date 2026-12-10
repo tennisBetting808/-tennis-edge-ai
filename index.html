@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tennis Edge AI</title>
+<style>
+body{margin:0;background:#0b1020;color:white;font-family:Arial;padding:20px}
+h1{color:#50e3a4}
+.card{background:#172139;padding:18px;border-radius:14px;margin:15px 0}
+.stat{font-size:28px;font-weight:bold}
+button{background:#50e3a4;border:0;padding:13px;border-radius:9px;font-weight:bold;width:100%}
+.small{color:#aab5cc;font-size:13px}
+</style>
+</head>
+<body>
+<h1>🎾 Tennis Edge AI</h1>
+<p class="small">Automatic market scanner • Medium risk</p>
+
+<div class="card">
+<div class="small">PAPER BALANCE</div>
+<div class="stat" id="balance">$100.00</div>
+</div>
+
+<div class="card">
+<h3>Market Scanner</h3>
+<p id="status">Waiting for live data connection...</p>
+<button onclick="scan()">Refresh scanner</button>
+</div>
+
+<div class="card">
+<h3>Trading Alerts</h3>
+<p id="alerts">No live alerts yet.</p>
+</div>
+
+<div class="card">
+<h3>Settings</h3>
+<p>Risk: Medium</p>
+<p>Mode: Paper trading only</p>
+<p>Real trades: Disabled</p>
+</div>
+
+<script>
+function scan(){
+document.getElementById("status").innerText =
+"Scanner not connected. Live API integration is the next step.";
+}
+</script>
+</body>
+</html>
